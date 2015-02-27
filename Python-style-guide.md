@@ -1,4 +1,4 @@
-For most things we should follow [PEP8](https://www.python.org/dev/peps/pep-0008/) and PEP257 unless there's a good reason not to.
+For most things we should follow [PEP8](https://www.python.org/dev/peps/pep-0008/) and [PEP257](https://www.python.org/dev/peps/pep-0257/) unless there's a good reason not to.
 
 PEP8 doesn't specify what to use for quoting strings. For consistency we should use single quotes. If a quoted string contains a single quote it's better to quote it with double quotes than to escape the single quote.
 
