@@ -9,7 +9,7 @@ example_a = 'This is a correctly quoted string.'
 example_b = "So's this one, but only because it contains a single quote."
 ```
 
-My preference is to not shy away from having additional vertical space because I think it increases readability.
+My preference is to not shy away from having additional vertical space (though never more than one consecutive blank line, or two between classes) because I think it increases readability.
 
 One deviation from PEP257 I prefer is to always have the opening and closing `"""` for docstrings on separate lines because it's easier for me to read.
 
