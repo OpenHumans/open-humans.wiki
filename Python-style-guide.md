@@ -14,3 +14,7 @@ My preference is to not shy away from having additional vertical space (though n
 One deviation from PEP257 I prefer is to always have the opening and closing `"""` for docstrings on separate lines because it's easier for me to read.
 
 I prefer a blank line before `if`, `for`, and `return` statements.
+
+## Variable naming
+
+Variable names should always be lower-cased and split by underscores at word boundaries. For referring to a class like `UserData` the format would be `user_data`, for example.
