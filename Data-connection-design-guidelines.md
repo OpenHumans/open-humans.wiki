@@ -2,8 +2,8 @@
 
 For importing data to Open Humans, there are three general scenarios for users:
 
-* **"data pull" sources**: Sources which have a standard authorization and data access API. (This is more typical for commercial data holders.) Users can grant Open Humans access to data via the data source's API, and Open Humans can then query that API to **pull** data for that user.
-* **"data push" sources**: Sources which don't have a standard API for authorization can instead using Open Humans as an OAuth2 provider. (This is more typical for research studies.) The user requests the data holder to **push** data to Open Humans, and instructs Open Humans to receive this data. Although OAuth2 is hosted by Open Humans, practically authorization is occurring when the data source is asked to push data. This process is an imitation of the process for a "data pull" source.
+* **"data pull" sources**: Sources which have a standard authorization and data access API. (This is more typical for commercial data holders.) Users can grant Open Humans access to data via the data source's API, and Open Humans can then query that API to **pull** data for that user. RunKeeper is an example of a "data pull" source.
+* **"data push" sources**: Sources which don't have a standard API for authorization can instead using Open Humans as an OAuth2 provider. (This is more typical for research studies.) The user requests the data holder to **push** data to Open Humans, and instructs Open Humans to receive this data. Although OAuth2 is hosted by Open Humans, practically authorization is occurring when the data source is asked to push data. This process is an imitation of the process for a "data pull" source. American Gut, GoViral, and PGP are examples of "data push" sources.
 
   **_For our design, we want both of these to look like each other.  
 The remainder of this document describes the general process, as well as details specific to either type._**
