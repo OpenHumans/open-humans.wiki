@@ -70,7 +70,7 @@ The user should be returned to Open Humans (`https://www.openhumans.org/member/m
 
 Open Humans offers the user the ability to remove the connection on their connections management page. Performing this connection removal results in removal of the "key data" in the Open Humans database, and de-authorization of the data source's access to the database (i.e. it can no longer record or change the key data). The data source can detect deauthorization has occurred if the access token is no longer valid and cannot be refreshed.
 
-The data source may also (optionally) offer users the ability to remove the connection. If they do this, they must (a) remove key data from the Open Humans database, and (2) de-authorize themselves using the Open Humans deauthorization endpoint.
+The data source may also (optionally) offer users the ability to remove the connection. If they do this, they must (a) first remove key data from the Open Humans database, and then (2) de-authorize themselves using the Open Humans deauthorization endpoint (sending POST with token, client_id, and client_secret parameters to `https://www.openhumans.org/oauth2/revoke_token/`).
 
 If the data source doesn't offer this, it must direct the user to the connections page on Open Humans where the user can de-authorize the Open Humans connection.
 
