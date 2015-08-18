@@ -52,7 +52,7 @@ It's also possible for users to start the process at this page on the data sourc
 
 ##### Authorizing data sharing
 
-The user authorizes Open Humans to have access. The data source sends the user back to Open Humans with a an identifier (`client_id`) that identifies this data source to Open Humans. In addition, if the `origin` parameter was sent to the data source, this is included.
+The user authorizes Open Humans to have access. The data source sends the user back to Open Humans with OAuth2 parameters, which includes an identifier that identifies this data source to Open Humans. In addition, if the `origin` parameter was sent to the data source, this is included. e.g. `https://www.openhumans.org/oauth2/authorize/?(OAuth2 parameters)&origin=open-humans`
 
 ##### Finalize data sharing
 
@@ -60,11 +60,11 @@ The user reviews the data connection description and finalizes on Open Humans.
 
 When the user finalizes, Open Humans sends them back to the data source website. As soon as the data source receives the user, the user is immediately redirected back to Open Humans. (i.e. the user may not notice that they revisited the data source website.)
 
-In the URL request made to the data source, the user carries an OAuth2 code that the data source can use to push data into the Open Humans database. (The data source should immediately exchange this code for an access token, and should automatically refresh the token as needed in the future.)
+In the URL request made to the data source, the user carries an OAuth2 code that the data source can use to push data into the Open Humans database. In addition, if the `origin` is included if it's been used in previous requests.
 
-The data source should immediately push "key data" to Open Humans. This may be the data itself, or identifiers or tokens that Open Humans can use to retrieve the data.
+The data source should immediately exchange the code for an access token, and should automatically refresh the token as needed in the future. Then, the data source should immediately push "key data" to Open Humans. This may be the data itself, or identifiers or tokens that Open Humans can use to retrieve the data.
 
-The user returns to Open Humans. If the `origin` parameter was originally included (indicating the user started on Open Humans), the user remains on Open Humans. If the `origin` parameter is absent (indicating the user started on the data source's site), the user is offered a choice: return to the data source's website or remain on Open Humans.
+The user should be returned to Open Humans (`https://www.openhumans.org/member/me/research-data/`), with the `origin` parameter if that's in use. If the `origin` parameter is included (indicating the user started on Open Humans), the user remains on Open Humans. If the `origin` parameter is absent (indicating the user started on the data source's site), the user is offered a choice: return to the data source's website or remain on Open Humans.
 
 ##### Removing the connection
 
