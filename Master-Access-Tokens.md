@@ -1,6 +1,6 @@
-Your project's master access token can be used to authorize automated usage of our API.
+When using our APIs, the master access token is used to authorize your project. This allows you to securely access data, upload data, send messages for your project members.
 
-This token allows you to securely access data, upload data, send messages for your project members.
+This is the only method for API usage by On-site projects. OAuth2 projects can also use user-specific OAuth2 access tokens.
 
 To ensure security, master access tokens are only valid for 24 hours.
 
