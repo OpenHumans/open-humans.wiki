@@ -1,0 +1,1 @@
+When a member joins and authorizes a project on Open Humans, they are assigned a random eight digit Project Member ID. This identifier uniquely and anonymously identifies the member for your project.
