@@ -1,3 +1,11 @@
+***
+
+#**This is an obsolete document.**
+
+**Please refer to our "projects" API for accessing and returning data to Open Humans members.**
+
+***
+
 ## Data source types
 
 For importing data to Open Humans, there are three general scenarios for users:
