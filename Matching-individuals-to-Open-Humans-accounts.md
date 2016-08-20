@@ -6,7 +6,7 @@ Depending on your set-up, there's a couple different methods!
 
 If so, you should create an [OAuth2 project](https://www.openhumans.org/direct-sharing/oauth2-setup/).
 
-You'll send your users to Open Humans to authorize your project, and you'll receive a user-specific token in return. You can use this token to access information for this user, and use other API features.
+You'll send your users to Open Humans to authorize your project, and you'll receive a user-specific token in return. You can use the token to retrieve this user's [[project member ID]], as well as other data and API features.
 
 ### Do you have an iOS or Android app?
 
@@ -22,4 +22,4 @@ If your data is matched to email addresses, there's a couple approaches you can 
 
 ### Are there other identifiers someone could share?
 
-Is there some other identifier someone could share with you, that you can use to retrieve their data? For example, their name and date of birth. If you set up as an [On-site project](https://www.openhumans.org/direct-sharing/on-site-setup/), you can send members to a form where they can share this information with you.
+Is there some other identifier someone could share with you, that you can use to retrieve their data? For example, their name and date of birth. If you set up as an [On-site project](https://www.openhumans.org/direct-sharing/on-site-setup/), you can send members to a form where they can share this information with you. Make sure you [[record their project member ID|Recording project member ID in surveys]] when you do this!
