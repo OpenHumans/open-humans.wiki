@@ -1,1 +1,5 @@
-Welcome to the open-humans wiki!
+Here's some quick guides for projects interested in working with Open Humans members.
+
+* **[[Matching individuals to Open Humans accounts]]**<br>Do you have a pre-existing project? A separate app or account system? Here's some tips on matching your individuals to their Open Humans account.
+
+* **[[Recording Project Member ID in surveys]]**<br>If you're running an [on-site project](https://www.openhumans.org/direct-sharing/on-site-features/), you might want to ask members to complete an additional form or survey. You should make sure to record their [[Project Member ID]], so you can connect those responses with the correct Open Humans account.
