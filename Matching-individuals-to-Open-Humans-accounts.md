@@ -10,7 +10,7 @@ You'll send your users to Open Humans to authorize your project, and you'll rece
 
 ### Do you have an iOS or Android app?
 
-You can create an [OAuth2 project](https://www.openhumans.org/direct-sharing/oauth2-setup/) to push data directly to Open Humans from a device.
+You can create an [OAuth2 project](https://www.openhumans.org/direct-sharing/oauth2-setup/) to access Open Humans APIs directly from a device.
 
 ### Do you have email addresses?
 
