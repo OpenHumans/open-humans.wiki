@@ -22,4 +22,4 @@ If your data is matched to email addresses, there's a couple approaches you can 
 
 ## Are there other identifiers someone could share?
 
-Is there some other identifier someone could share with you, that you can use to retrieve their data? For example, their name and date of birth. If you set up as an [On-site project](https://www.openhumans.org/direct-sharing/on-site-setup/), you can send members to a form where they can share this information with you. Make sure you [[record their project member ID|Recording project member ID in surveys]] when you do this!
+Is there some other identifier someone could share with you, that you can use to retrieve their data? For example, their name and date of birth. If you set up as an [On-site project](https://www.openhumans.org/direct-sharing/on-site-setup/), you can [[send members to a form|Sending members to surveys and forms]] where they can share additional information with you.
