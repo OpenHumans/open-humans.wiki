@@ -1,4 +1,4 @@
-If you have a pre-existing project, you may be wondering how to match these individuals to their Open Humans accounts.
+If you have a pre-existing project, you may be wondering how to match your individuals to their Open Humans accounts.
 
 Depending on your set-up, there's a couple different methods!
 
