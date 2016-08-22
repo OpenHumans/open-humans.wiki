@@ -1,4 +1,4 @@
-If you have a pre-existing project, you can invite your current users to join Open Humans.
+If you have a pre-existing project, you can invite your current users to join Open Humans. This enables them to donate data to your project and/or allows you to return data to their account.
 
 You may be wondering how to match your individuals to their Open Humans accounts.
 
