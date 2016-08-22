@@ -19,7 +19,9 @@ If authorized, your project can send messages through Open Humans (members recei
 ```
 Thanks for joining our project!
 
-We have a follow-up survey we'd like you to complete: http://www.example.com/?id={{ PROJECT_MEMBER_ID }}
+We have a follow-up survey we'd like you to complete:
+
+  http://www.example.com/?id={{ PROJECT_MEMBER_ID }}
 
 Sincerely,
 
