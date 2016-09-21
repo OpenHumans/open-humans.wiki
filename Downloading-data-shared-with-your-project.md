@@ -10,7 +10,7 @@ If you're technically proficient, you may want to work with our APIs directly to
 
 We also have a Python package that comes with a command line tool that can be used to download data: [open-humans-api](https://github.com/OpenHumans/open-humans-api/)
 
-### Mac OSX Walkthrough
+### Mac OSX Walkthrough: Download data shared with a project
 
 Here's a walkthrough of how you can use our command line tool to download all data files currently shared with your project.
 
@@ -23,7 +23,3 @@ _Note: if you're proficient with Python, you might want to be using brew and vir
 5. **Create a directory to put your data:** `mkdir MyProjectData`
 6. **Find your master access token in Open Humans:** Follow our [master access tokens|instructions to get your master access token]. Copy the token, you'll use it in the next command.
 7. **Download all data:** Use your master access token to run the following command: `ohproj-download -T YOUR_MASTER_ACCESS_TOKEN -d MyProjectData`
-
-## Downloading data in Mac OSX
-
-###
