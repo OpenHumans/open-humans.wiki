@@ -10,11 +10,11 @@ If you're technically proficient, you may want to work with our APIs directly to
 
 We also have a Python package that comes with a command line tool that can be used to download data: [open-humans-api](https://github.com/OpenHumans/open-humans-api/)
 
-### Mac OSX Walkthrough: Download data shared with a project
+### macOS Walkthrough: Download data shared with a project
 
-Here's a walkthrough of how you can use our command line tool to download all data files currently shared with your project.
+Here's a walkthrough of how you can use our command line tool to download all data files currently shared with your project, using the Apple macOS operating system.
 
-_Note: if you're proficient with Python, you might want to be using brew and virtualenv to "sandbox" the installed software. The instructions below install packages "globally". [See this guide for OSX development setup.](https://hackercodex.com/guide/python-development-environment-on-mac-osx/)_
+_Note: if you're proficient with Python, you might want to be using brew and virtualenv to "sandbox" the installed software. The instructions below install packages "globally". [See this guide for macOS development setup.](https://hackercodex.com/guide/python-development-environment-on-mac-osx/)_
 
 1. **Open the "Terminal" app:** All of these commands run within "Terminal". You can find the "Terminal" application within your "Utilities" folder.
 2. **Install pip:** If you don't already have pip installed, you can install it by running this command in Terminal: `sudo easy_install pip`<br>_(Unnecessary if using brew.)_
