@@ -21,7 +21,7 @@ _Note: if you're proficient with Python, you might want to be using brew and vir
 3. **Install open-humans-api:** You can install our package globally by running this in Terminal: `sudo pip install open-humans-api`.<br>_(If using brew and/or virtualenv, you should avoid global installation and just run `pip install open-humans-api`.)_
 4. **Navigate to your Desktop:** `cd ~/Desktop`
 5. **Create a directory to put your data:** `mkdir MyProjectData`
-6. **Use a project master access token to download data:** Copy and paste the following command into Terminal (all on a single line). This uses a "demo" project token. It should download data for a single project member:<br>
+6. **Use a project master access token to download data:** Copy and paste the following command into Terminal. (Note: all of this should be on a single line.) This uses a "demo" project token. It should download data for a single project member:<br>
 `ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP -d MyProjectData`
 7. **You can also download a metadata CSV:** If you don't want the files, just some information about them.<br>
 `ohproj-download-metadata -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --output-csv MyProjectMetadata.csv`
