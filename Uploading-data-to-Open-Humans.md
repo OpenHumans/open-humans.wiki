@@ -24,6 +24,6 @@ _Note: if you're proficient with Python, you might want to be using brew and vir
   * **Make the directory:** `mkdir MyProjectData`<br>
   * **Sync data:**<br>`ohproj-download  --project-data -T YOUR_MASTER_ACCESS_TOKEN -d MyProjectData`
 6. **Organize the files you want to upload:** There should be a subdirectory for each member ID. Put files inside these that you wish to upload to that member's account.<br>_(Note: Just files! No subdirectories. If you have a lot of files, you should consider packaging them as a `.tar.gz` first.)_
-7. **Draft a metadata file:** `ohproj-metadata -d MyProjectData --create-csv MyProjectData_metadata.csv`
+7. **Draft a metadata file:** `ohproj-upload-metadata -d MyProjectData --create-csv MyProjectData_metadata.csv`
 8. **Edit this file as needed:** You can use a spreadsheet editor to edit this file to add tags and descriptions. (Note: the "tags" column should be a list of comma separated strings, e.g. `tag1, tag2, funny-tag, weird-tag`.) Remember to save as CSV format!
 9. **Upload your data:** Using the updated metadata file, upload your data:<br>`ohproj-upload -T YOUR_MASTER_ACCESS_TOKEN --metadata-csv MyProjectData_metadata_updated.csv -d MyProjectData`
