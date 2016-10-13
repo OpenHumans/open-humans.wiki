@@ -1,4 +1,6 @@
-When a member joins and authorizes an [On-site project](https://www.openhumans.org/direct-sharing/on-site-setup/), you can send them to a URL of your choosing.
+When a member joins and authorizes an [On-site project](https://www.openhumans.org/direct-sharing/on-site-setup/), you can optionally send them to a URL of your choosing.
+
+Also, projects can [send messages](https://www.openhumans.org/direct-sharing/on-site-messages/) to members (received as emails), and these can include URLs. (Note: to send messages, your project must include this as one of the requested permissions.)
 
 This URL can be a link to a form or survey. The URL can also contain their [[Project Member ID]], allowing you to match survey and form information to the corresponding Open Humans member.
 
