@@ -27,3 +27,5 @@ _Note: if you're proficient with Python, you might want to be using brew and vir
 `ohproj-download-metadata -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --output-csv MyProjectMetadata.csv`
 7. **Find your own master access token:** To download data for your own project's members, you'll need to follow our [[instructions to get your master access token|master access tokens]].
 8. **More options:** Learn about more options by running `ohproj-download --help`
+
+Unless you're performing a member-specific download, directories will be created for each project member ID. Also, unless a source is specified, all shared sources are downloaded and data is sorted into subdirectories according to source.
