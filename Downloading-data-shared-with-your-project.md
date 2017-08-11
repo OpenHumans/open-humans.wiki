@@ -23,6 +23,8 @@ _Note: if you're proficient with Python, you might want to be using brew and vir
 5. **Create a directory to put your data:** `mkdir MyProjectData`
 6. **Use a project master access token to download data:** Copy and paste the following command into Terminal. (Note: all of this should be on a single line.) This uses a "demo" project token. It should download data for a single project member:<br>
 `ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP -d MyProjectData`
+* If you substitute in your project's token, the above command will download ALL user files to MyProjectData.
+* You can also download individual member data by adding `-m 12345678` (where 12345678 is the member ID) in the command. The full command, for example, would be `ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP -m 12345678 -d MyProjectData`
 7. **You can also download a metadata CSV:** If you don't want the files, just some information about them.<br>
 `ohproj-download-metadata -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --output-csv MyProjectMetadata.csv`
 7. **Find your own master access token:** To download data for your own project's members, you'll need to follow our [[instructions to get your master access token|master access tokens]].
