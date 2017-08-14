@@ -1,0 +1,55 @@
+## Different ways to pull data down from an Open Humans project
+
+Here are some example ways to pull down data from an Open Humans project. For more details, also [check out this page](https://github.com/OpenHumans/open-humans/wiki/Downloading-data-shared-with-your-project).
+
+*(**Note**: In these examples, `XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP` is an example project token - make sure to use your project's token. Ditto for substituting in the appropriate member ID instead of the examples `12345678`).* 
+
+***
+
+#### 1. You can pull down a metadata file to see the data included in the project:
+
+`ohproj-download-metadata -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --output-csv MyProjectMetadata.csv`
+
+***
+
+#### 2. You can download all data at once for your project:
+
+`ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP -d MyProjectData`
+
+***
+
+#### 3. You can pull down individual project members’ data for your project:
+
+`ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP -m 12345678 -d MyProjectData`
+
+***
+
+#### 4. You can categorize member data into lists, and pull batches of data based on the lists. 
+
+* This is helpful for excluding people's data who you know have joined the project but don’t have the required data to participate in a project and shouldn't be downloaded every time. Here's an example for using `--excludelist`:
+
+`ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --excludelist BlackList.txt -d MyProjectData`
+
+* This can also be helpful for tracking which members data are used for various projects, by creating white list files for the project and updating if/when you add members to that project `--memberlist`
+
+`ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --memberlist WhiteList.txt -d MyProjectData`
+
+or:
+
+`ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --memberlist Project123ParticipantList.txt -d MyProjectData`
+
+***
+
+### How to create a whitelist or memberexclude list:
+
+1. Type `vi WhiteList.txt` on the command line and hit enter. 
+(You can change WhiteList.txt to be WhateverYouWantToCallIt.txt)
+
+2. This opens a blank file.
+
+* Type `i` to enter insert mode. 
+* Type, or paste, the list of numbers into the file. 
+* When you’re finished, hit the escape key to exit insert mode. 
+* To save the file and exit, type colon, w, q, and ! (i.e. `:wq!`) and hit enter. If you want to save, but continue viewing the file, just type `:w!`. To exist without saving, `:q!`. 
+
+3. Check where you created the WhiteList.txt file. That needs to be in whatever directory you are in for running the command. I.e. if you’re in your Desktop, and create your `MyProjectData` folder there, your WhiteList.txt file should be in your Desktop directory folder.
