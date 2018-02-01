@@ -27,5 +27,6 @@
 - Authorization: code + Client ID + Secret
 - HTTP Method: POST
 - Purpose: Creates a user-specific token and refresh token that can be used for ongoing authorization.
-    - In an OAuth2 process, users are sent to `/direct-sharing/projects/oauth2/authorize/` with Client ID as a parameter. This endpoint exchanges the code for tokens to use other endpoints.
+    - In an OAuth2 process, users are sent to `/direct-sharing/projects/oauth2/authorize/` with Client ID as a parameter. If they authorize, they are returned with a temporary code.
+    - This endpoint exchanges this code for tokens, which can be used in other endpoints.
     - This endpoint is also used to exchange refresh tokens for new tokens, enabling ongoing authorization.
