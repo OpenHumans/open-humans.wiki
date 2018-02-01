@@ -19,7 +19,7 @@
 
 ## Project API Endpoints
 
-These endpoints are used by projects, usually with a [[Master access token|Master Access Tokens]] or OAuth2 token.
+These endpoints are used by projects, usually with a [[Master access token|Master Access Tokens]] or OAuth2 access token.
 
 ### /api/direct-sharing/project/members/
 
@@ -31,7 +31,7 @@ These endpoints are used by projects, usually with a [[Master access token|Maste
 - GET / OAuth2 Access Token
 - Returns: Data for a specific user, including shared data files.
 
-### /api/direct-sharing/project/exchange-member/
+### /api/direct-sharing/project/message/
 
 - POST / Master Access Token or OAuth2 Access Token
 - Purpose: Send an email to individual users, or in bulk.
@@ -40,7 +40,7 @@ These endpoints are used by projects, usually with a [[Master access token|Maste
 
 - POST / Master Access Token or OAuth2 Access Token
 - Purpose: Simple file upload to member account.
-    - Large files may time out, in which case the "direct" endpoints need to be used (see below).
+    - Large files may time out, in which case the "direct" and "complete" endpoints need to be used (see below).
 
 ### /api/direct-sharing/project/files/upload/direct/
 
