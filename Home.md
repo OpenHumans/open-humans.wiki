@@ -1,4 +1,6 @@
-Here's some quick guides for projects interested in working with Open Humans members.
+# Open Humans documentation
+
+## Guides for projects
 
 * **[[Matching individuals to Open Humans accounts]]**<br>Do you have a pre-existing project? A separate app or account system? Here's some tips on matching your individuals to their Open Humans account.
 
@@ -7,3 +9,7 @@ Here's some quick guides for projects interested in working with Open Humans mem
 * **[[Downloading data shared with your project]]**<br>Do you have a project that is receiving data shared by members? Here's some tips on how to download that data.
 
 * **[[Uploading data to Open Humans]]**<br>Do you want to add data from your project to Open Humans? Research studies and other data-holders can return data to individuals via Open Humans! Here's some tips on how to upload data to your members' accounts.
+
+## API documentation
+
+* **[[API endpoints]]**<br>List of all API endpoints and summary of functionality.
