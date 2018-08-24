@@ -16,7 +16,7 @@ It's now possible to remove members from a project. (See the [Open Humans docume
 
 > If you think this removal is in error – you can simply rejoin the project (go to _[project url]_)._[You may also want to explain how to upload the required data sources for the project.]_
 
-> If you are having challenges with the [data upload type/method], you can re-join the _[Insert your project name here]_ and use the “send a message to this project” button to anonymously message me within Open Humans and ask for help. 
+> If you are having challenges with the _[data upload type/method]_, you can re-join the _[Insert your project name here]_ and use the “send a message to this project” button to anonymously message me within Open Humans and ask for help. 
 
 > Thanks for your interest in _[Insert your project name here]_
 
