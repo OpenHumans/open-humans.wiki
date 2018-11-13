@@ -6,7 +6,7 @@ To ensure security, master access tokens are only valid for 24 hours.
 
 ## Getting your master access token
 
-1. Go to your project management page.
+1. Go to your [project management page](https://www.openhumans.org/direct-sharing/projects/manage/).
 
 2. Click on your project's name to see project details.
 
