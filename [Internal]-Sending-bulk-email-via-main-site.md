@@ -2,6 +2,11 @@
 
 These notes describe how the `bulk_email` management command can be used by staff with admin access to the main site, to send newsletters and other emails out to Open Humans members.
 
+**Note from Mad:** Pretty much every time I use this command, I'm cautious and do things like...
+* edit the management command itself for some sanity checks (like adding a premature `print` and `return`)
+* _before_ doing a *real* email, run it WITHOUT the Mailgun environment variable and watch console output
+* send to a test email list of myself, people that are helping test
+
 Currently it's pretty hacky. So... notes.
 
 ## Local files and configurations
