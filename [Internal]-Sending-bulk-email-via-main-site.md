@@ -12,6 +12,7 @@ site to send emails. **Dangerous information is in bold** (be careful with these
 * **.env configuration** never in git!
   * DATABASE_URL: set to read-only production database in Heroku
   * **MAILGUN_PASSWORD**: taken from Heroku – don't leave this set! your local repository has the power to email all users with this!
+  * BULK_EMAIL_TEMPLATE_DIR: full path to local dir your templates are in (matches the -t flag)
 * files
   * **Email list** - be careful this doesn't end up in git!
   * Email content subject: `.subject` suffix
