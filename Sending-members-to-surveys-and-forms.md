@@ -42,4 +42,6 @@ Because the field will be visible to the user, it's a good idea to explain it. F
 
 If you're using Qualtrics, you can include the project member ID as ["embedded data"](https://www.qualtrics.com/support/survey-platform/survey-module/survey-flow/standard-elements/embedded-data/).
 
+### REDCap: pre-populated form answer
 
+You can similarly do this in REDCap, creating the first field of your survey to be a fieldname (e.g. "projectmemberid") and then appending "&projectmemberid={{PROJECT_MEMBER_ID}}" in your URL that is sent via the OpenHumans messaging system to autopopulate the ID into the URL and thus the first survey field. (*See more examples under the 'Surveys: How to pre-fill survey questions' section [here](https://wiki.library.ucsf.edu/display/RKB/REDCap+Frequently+Asked+Questions)*)
