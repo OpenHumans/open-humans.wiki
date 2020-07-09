@@ -38,6 +38,8 @@ or:
 
 `ohproj-download -T XitlFDXBqm5TRK8Vuh3Ey2cDFdiTWz7amKpot97H9Xfgak1qpvray0b0arQhvpEP --memberlist Project123ParticipantList.txt -d MyProjectData`
 
+**TIP** - if you get an [error](https://github.com/OpenHumans/open-humans-api/issues/103) saying 'Each line in whitelist or blacklist is expected ', it may be because there are some 7-digit member numbers. Add a zero in front of those, re-save your list file, and then the data pull should work as expected.
+
 ***
 
 ### How to create a whitelist or memberexclude list:
@@ -51,5 +53,7 @@ or:
 * Type, or paste, the list of numbers into the file. 
 * When you’re finished, hit the escape key to exit insert mode. 
 * To save the file and exit, type colon, w, q, and ! (i.e. `:wq!`) and hit enter. If you want to save, but continue viewing the file, just type `:w!`. To exist without saving, `:q!`. 
+
+`TIP: look at the list of numbers, if some are 7 numbers long, they have a leading zero that was dropped. Add a zero in front of those member numbers, otherwise many of the scripts may error out because it checks for an 8-digit member number.`
 
 3. Check where you created the WhiteList.txt file. That needs to be in whatever directory you are in for running the command. I.e. if you’re in your Desktop, and create your `MyProjectData` folder there, your WhiteList.txt file should be in your Desktop directory folder.
