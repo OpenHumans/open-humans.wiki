@@ -99,3 +99,8 @@ ValueError: No JSON object could be decoded
 Consider installing `pyenv` following the advice [here](https://opensource.com/article/19/5/python-3-default-mac) to instead update and use a relevant Python version. Note - the instructions reference 3.7.3, which was the latest python version when the article was written. Check for the [latest version number, e.g. 3.9.6 or later](https://www.python.org/downloads/macos/) and use that in place of 3.7.3 in those instructions. 
 
 Watch for error messages in the output of each step, installing pyenv may involve some additional commands such as updating your homebrew, pip, etc along the way. 
+
+To run with `pyenv`, [follow these instructions](https://opensource.com/article/20/4/pyenv), summarized here:
+1. `which python` will likely return `/usr/local/bin/python`, so run `PATH=$(pyenv root)/shims:$PATH`, then `which python` should return `/Users/my_username/.pyenv/shims/python`.
+2. Run `echo 'PATH=$(pyenv root)/shims:$PATH' >> ~/.bashrc` then `python -V` to check the version (should be the version you want, e.g. 3.9.6). 
+3. Run `python -m venv venv` (no output) then `source ./venv/bin/activate`, and a `(venv)` should show up to the left of your device name now. You're now running the virtual environment for this terminal session and can proceed to use the above OH API calls. 
